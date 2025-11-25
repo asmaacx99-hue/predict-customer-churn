@@ -1,0 +1,28 @@
+# Predicting Customer Churn Using Machine Learning
+
+## Project Description
+This project predicts which credit card customers may leave using machine learning. Using Kaggle data on demographics and card activity, the project cleans and analyzes the data, then builds models like Random Forest, Gradient Boosting, and XGBoost to identify key churn factors and support retention strategies.
+
+## Dataset
+Source: Kaggle  
+Credit Card Customers Prediction Dataset  
+Contains customer demographics, credit card usage behavior, and churn labels.
+
+## Data Preparation
+- Dropped unnecessary columns  
+- Encoded categorical features  
+- Scaled numerical values  
+- Used SMOTE to balance classes  
+- Split data into training/testing sets  
+
+## Models Used
+- Random Forest  
+- Gradient Boosting  
+- XGBoost  
+
+## Evaluation Metrics
+- Accuracy  
+- Precision  
+- Recall  
+- F1-score  
+- ROC-AUC  
